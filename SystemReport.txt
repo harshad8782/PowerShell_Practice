@@ -1,0 +1,38 @@
+=== System Health Report ===
+Generated On: 03/17/2026 20:04:55
+--- Disk Usage ---
+
+Name           Used (GB)     Free (GB) Provider      Root                                                          CurrentLocation
+----           ---------     --------- --------      ----                                                          ---------------
+C                 164.85        131.76 FileSystem    C:\                                                                          
+D                  70.02         79.98 FileSystem    D:\                                                                PowerShell
+Temp              164.85        131.76 FileSystem    C:\Users\Raurale\AppData\Local\Tem…                                          
+
+
+
+--- CPU Usage ---
+
+DeviceID Name                                            Caption                             MaxClockSpeed SocketDesignation Manuf
+                                                                                                                             actur
+                                                                                                                             er
+-------- ----                                            -------                             ------------- ----------------- -----
+CPU0     AMD Ryzen 7 7435HS                              AMD64 Family 25 Model 68 Stepping 1 3100          FP7r2             Auth…
+
+
+
+Name                                            LoadPercentage
+----                                            --------------
+AMD Ryzen 7 7435HS                                          14
+
+
+
+--- Memory Usage ---
+Memory Usage Summary:
+Used Memory: 62.14 %
+Free Memory: 37.86 %
+
+--- Service's Data ---
+-- Running Services --
+Appinfo, AppXSvc, ArmouryCrateControlInterface, ArmouryCrateService, AsusAppService, AsusCertService, ASUSOptimization, AsusPTPService, ASUSSoftwareManager, ASUSSwitch, ASUSSystemAnalysis, ASUSSystemDiagnosis, AudioEndpointBuilder, Audiosrv, BDESVC, BFE, BrokerInfrastructure, bthserv, camsvc, cbdhsvc_a1a90, CDPSvc, CDPUserSvc_a1a90, ClickToRunSvc, CoreMessagingRegistrar, CryptSvc, DcomLaunch, DeviceAssociationService, DeviceInstall, DevicesFlowUserSvc_a1a90, DevQueryBroker, Dhcp, DiagTrack, DispBrokerDesktopSvc, DisplayEnhancementService, Dnscache, DoSvc, DPS, DtsApo4Service, DusmSvc, EventLog, EventSystem, FontCache, GameSDK Service, GamingServices, GamingServicesNet, GlideXNearService, GlideXRemoteService, GlideXService, GlideXServiceExt, gpsvc, hns, HvHost, InstallService, InventorySvc, iphlpsvc, KeyIso, LanmanServer, LanmanWorkstation, lfsvc, LicenseManager, LightingService, lmhosts, LSM, MDCoreSvc, mpssvc, MySQL80, NcbService, netprofm, nsi, nvagent, NvContainerLocalSystem, NVDisplay.ContainerLocalSystem, NWSAPAutoWorkstationUpdateSvc, OneSyncSvc_a1a90, PcaSvc, PlugPlay, PolicyAgent, postgresql-x64-17, Power, ProfSvc, RasMan, RmSvc, ROG Live Service, RpcEptMapper, RpcSs, RtkAudioUniversalService, RtkBtManServ, SamSs, Schedule, SecurityHealthService, SENS, SharedAccess, ShellHWDetection, Spooler, SSDPSRV, SstpSvc, StateRepository, StorSvc, SysMain, SystemEventsBroker, TextInputManagementService, Themes, TimeBrokerSvc, TokenBroker, TrkWks, UdkUserSvc_a1a90, UserManager, UsoSvc, VaultSvc, Wcmsvc, WdiSystemHost, WdNisSvc, webthreatdefsvc, webthreatdefusersvc_a1a90, whesvc, WinDefend, WinHttpAutoProxySvc, Winmgmt, WlanSvc, wlidsvc, WpnService, WpnUserService_a1a90, WSAIFabricSvc, wscsvc, WSearch, WSLService
+-- Stopped Services --
+AarSvc_a1a90, ADPSvc, ALG, AppIDSvc, AppReadiness, ApxSvc, asus, asusm, autotimesvc, AxInstSV, BcastDVRUserService_a1a90, BITS, BluetoothUserService_a1a90, BTAGService, BthAvctpSvc, CaptureService_a1a90, CertPropSvc, ClipSVC, CloudBackupRestoreSvc_a1a90, com.docker.service, COMSysApp, ConsentUxUserSvc_a1a90, CredentialEnrollmentManagerUserSvc_a1a90, dcsvc, defragsvc, DeviceAssociationBrokerSvc_a1a90, DevicePickerUserSvc_a1a90, diagsvc, DmEnrollmentSvc, dmwappushservice, dot3svc, DsmSvc, DsSvc, EapHost, edgeupdate, edgeupdatem, EFS, embeddedmode, EntAppSvc, fdPHost, FDResPub, fhsvc, FileSyncHelper, FrameServer, FrameServerMonitor, FvSvc, GameInputRedistService, GameInputSvc, GoogleChromeElevationService, GoogleUpdaterInternalService148.0.7730.0, GoogleUpdaterService148.0.7730.0, GraphicsPerfSvc, hidserv, hpatchmon, icssvc, IKEEXT, IpxlatCfgSvc, KtmRm, lltdsvc, LocalKdc, LxpSvc, MapsBroker, McmSvc, McpManagementService, MessagingService_a1a90, MicrosoftEdgeElevationService, midisrv, MSDTC, MSiSCSI, msiserver, NaturalAuthentication, NcaSvc, NcdAutoSetup, Netlogon, Netman, NetSetupSvc, NetTcpPortSharing, NgcCtnrSvc, NgcSvc, NlaSvc, NPSMSvc_a1a90, OneDrive Updater Service, P9RdrService_a1a90, PenService_a1a90, perceptionsimulation, PerfHost, PhoneSvc, PimIndexMaintenanceSvc_a1a90, pla, PrintDeviceConfigurationService, PrintNotify, PrintScanBrokerService, PrintWorkflowUserSvc_a1a90, PushToInstall, QWAVE, RasAuto, refsdedupsvc, RemoteAccess, RemoteRegistry, RetailDemo, RpcLocator, SCardSvr, ScDeviceEnum, SCPolicySvc, SDRSVC, seclogon, SEMgrSvc, SensorDataService, SensorService, SensrSvc, SessionEnv, shpamsvc, smphost, SmsRouter, SNMPTrap, sppsvc, ssh-agent, StiSvc, svsvc, swprv, TapiSrv, TermService, TieringEngineService, TroubleshootingSvc, TrustedInstaller, tzautoupdate, UmRdpService, UnistoreSvc_a1a90, upnphost, UserDataSvc_a1a90, vds, vmcompute, vmicguestinterface, vmicheartbeat, vmickvpexchange, vmicrdv, vmicshutdown, vmictimesync, vmicvmsession, vmicvss, VSS, W32Time, WaaSMedicSvc, WalletService, WarpJITSvc, wbengine, WbioSrvc, wcncsvc, WdiServiceHost, WebClient, Wecsvc, WEPHOSTSVC, wercplsupport, WerSvc, WFDSConMgrSvc, WiaRpc, WinRM, wisvc, wlpasvc, WManSvc, wmiApSrv, WMPNetworkSvc, workfolderssvc, WpcMonSvc, WPDBusEnum, wuauserv, wuqisvc, WwanSvc, XblAuthManager, XblGameSave, XboxGipSvc, XboxNetApiSvc
